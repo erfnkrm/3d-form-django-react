@@ -1,6 +1,6 @@
-# Django React AI Project
+# 3D Form Django React Project
 
-A full-stack web application built with Django REST Framework backend and React frontend, featuring AI capabilities and secure token-based authentication.
+A full-stack web application built with Django REST Framework backend and React frontend, featuring 3D form capabilities and secure token-based authentication.
 
 ## Features
 
@@ -32,7 +32,7 @@ A full-stack web application built with Django REST Framework backend and React 
 1. **Clone the repository**
    ```bash
    git clone <your-repo-url>
-   cd react_ai
+   cd 3d-form-django-react
    ```
 
 2. **Create and activate virtual environment**
@@ -64,7 +64,7 @@ A full-stack web application built with Django REST Framework backend and React 
 
 7. **Install frontend dependencies**
    ```bash
-   cd bolt
+   cd 3d_react_form
    npm install
    ```
 
@@ -82,7 +82,7 @@ A full-stack web application built with Django REST Framework backend and React 
 
 2. **For frontend development (in separate terminal)**
    ```bash
-   cd bolt
+   cd 3d_react_form
    npm run dev
    ```
 
@@ -107,11 +107,11 @@ The application provides REST API endpoints with token authentication. Access th
 ## Project Structure
 
 ```
-react_ai/
+3d-form-django-react/
 ├── api/                    # Django API app
 ├── frontend/              # Frontend app
-├── bolt/                  # Vite/React build directory
-├── react_ai/             # Django project settings
+├── 3d_react_form/         # Vite/React build directory
+├── 3d_django_backend/     # Django project settings
 ├── static/               # Static files
 ├── .env                  # Environment variables (not in git)
 ├── .env.example          # Environment variables template

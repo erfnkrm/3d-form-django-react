@@ -1,5 +1,5 @@
 """
-URL configuration for react_ai project.
+URL configuration for 3d_django_backend project.
 
 The `urlpatterns` list routes URLs to views. For more information please see:
     https://docs.djangoproject.com/en/5.1/topics/http/urls/
